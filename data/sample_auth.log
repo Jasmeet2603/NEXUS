@@ -1,0 +1,13 @@
+Dec  9 03:14:22 server sshd[1234]: Failed password for invalid user admin from 192.168.1.25 port 5522 ssh2
+Dec  9 03:14:25 server sshd[1234]: Failed password for invalid user admin from 192.168.1.25 port 5523 ssh2
+Dec  9 03:14:28 server sshd[1234]: Failed password for invalid user admin from 192.168.1.25 port 5524 ssh2
+Dec  9 03:14:31 server sshd[1234]: Failed password for root from 192.168.1.25 port 5525 ssh2
+Dec  9 03:14:34 server sshd[1234]: Failed password for root from 192.168.1.25 port 5526 ssh2
+Dec  9 03:14:37 server sshd[1234]: Failed password for root from 192.168.1.25 port 5527 ssh2
+Dec  9 03:20:01 server sshd[1301]: Failed password for root from 10.0.0.5 port 4021 ssh2
+Dec  9 03:20:05 server sshd[1301]: Failed password for root from 10.0.0.5 port 4022 ssh2
+Dec  9 03:20:09 server sshd[1301]: Failed password for root from 10.0.0.5 port 4023 ssh2
+Dec  9 03:20:13 server sshd[1301]: Failed password for root from 10.0.0.5 port 4024 ssh2
+Dec  9 09:02:11 server sshd[1450]: Failed password for alice from 10.0.0.11 port 3300 ssh2
+Dec  9 09:02:19 server sshd[1450]: Accepted password for alice from 10.0.0.11 port 3311 ssh2
+Dec  9 09:15:42 server sshd[1472]: Accepted password for bob from 10.0.0.12 port 4000 ssh2
