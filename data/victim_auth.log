@@ -1,0 +1,191 @@
+2026-12-10T06:07:22.181301+00:00 jasmeet passwd[1102]: password for 'jasmeet' changed by 'root'
+2026-12-10T06:07:22.188622+00:00 jasmeet systemd-logind[1130]: New seat seat0.
+2026-12-10T06:07:22.188630+00:00 jasmeet systemd-logind[1130]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-10T06:07:22.188657+00:00 jasmeet systemd-logind[1130]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-10T06:07:22.188727+00:00 jasmeet polkitd[1123]: Loading rules from directory /etc/polkit-1/rules.d
+2026-12-10T06:07:22.188733+00:00 jasmeet polkitd[1123]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-12-10T06:07:22.188751+00:00 jasmeet polkitd[1123]: Finished loading, compiling and executing 6 rules
+2026-12-10T06:07:22.188762+00:00 jasmeet polkitd[1123]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-12-10T06:07:33.236416+00:00 jasmeet login[1202]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+2026-12-10T06:07:33.237322+00:00 jasmeet login[1202]: PAM adding faulty module: pam_lastlog.so
+2026-12-10T06:07:37.305421+00:00 jasmeet login[1202]: pam_unix(login:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:07:37.324173+00:00 jasmeet systemd-logind[1130]: New session 1 of user jasmeet.
+2026-12-10T06:07:37.395364+00:00 jasmeet (systemd): pam_unix(systemd-user:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:15:01.662394+00:00 jasmeet CRON[1569]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:15:01.673113+00:00 jasmeet CRON[1569]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:15:47.261280+00:00 jasmeet sudo: pam_unix(sudo:auth): authentication failure; logname=jasmeet uid=1000 euid=0 tty=/dev/tty1 ruser=jasmeet rhost=  user=jasmeet
+2026-12-10T06:15:55.207287+00:00 jasmeet sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/hostnamectl set-hostname victim-ubuntu
+2026-12-10T06:15:55.208345+00:00 jasmeet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:15:55.286991+00:00 jasmeet sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:16:07.619748+00:00 jasmeet sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/hostnamectl set-hostname victim-ubuntu
+2026-12-10T06:16:07.621015+00:00 jasmeet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:16:07.632453+00:00 jasmeet sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:17:01.677917+00:00 jasmeet CRON[1586]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:17:01.683573+00:00 jasmeet CRON[1586]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:25:01.693059+00:00 jasmeet CRON[1601]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:25:01.693839+00:00 jasmeet CRON[1600]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:25:01.700364+00:00 jasmeet CRON[1601]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:25:01.732698+00:00 jasmeet CRON[1600]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:33:12.476088+00:00 jasmeet sudo: pam_unix(sudo:auth): authentication failure; logname=jasmeet uid=1000 euid=0 tty=/dev/tty1 ruser=jasmeet rhost=  user=jasmeet
+2026-12-10T06:33:26.530798+00:00 jasmeet sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/sed -i s/jasmeet/victim-ubuntu/g /etc/hosts
+2026-12-10T06:33:26.531716+00:00 jasmeet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:33:26.539475+00:00 jasmeet sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:34:18.181337+00:00 jasmeet sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/nano /etc/hosts
+2026-12-10T06:34:18.182079+00:00 jasmeet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:35:01.743497+00:00 jasmeet CRON[1649]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:35:01.751815+00:00 jasmeet CRON[1649]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:36:28.252915+00:00 jasmeet sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:36:54.827073+00:00 jasmeet sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/sbin/reboot
+2026-12-10T06:36:54.828083+00:00 jasmeet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:36:54.841243+00:00 jasmeet systemd-logind[1130]: The system will reboot now!
+2026-12-10T06:36:54.858305+00:00 jasmeet sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:36:54.879595+00:00 jasmeet systemd-logind[1130]: System is rebooting.
+2026-12-10T06:37:11.474938+00:00 victim-ubuntu systemd-logind[892]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-10T06:37:11.474942+00:00 victim-ubuntu systemd-logind[892]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-10T06:37:11.474946+00:00 victim-ubuntu systemd-logind[892]: New seat seat0.
+2026-12-10T06:37:11.474991+00:00 victim-ubuntu polkitd[883]: Loading rules from directory /etc/polkit-1/rules.d
+2026-12-10T06:37:11.474995+00:00 victim-ubuntu polkitd[883]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-12-10T06:37:11.474999+00:00 victim-ubuntu polkitd[883]: Finished loading, compiling and executing 6 rules
+2026-12-10T06:37:11.475031+00:00 victim-ubuntu polkitd[883]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-12-10T06:37:29.441833+00:00 victim-ubuntu login[1112]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+2026-12-10T06:37:29.441993+00:00 victim-ubuntu login[1112]: PAM adding faulty module: pam_lastlog.so
+2026-12-10T06:37:33.419902+00:00 victim-ubuntu login[1112]: pam_unix(login:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:37:33.470784+00:00 victim-ubuntu systemd-logind[892]: New session 1 of user jasmeet.
+2026-12-10T06:37:33.503255+00:00 victim-ubuntu (systemd): pam_unix(systemd-user:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:38:29.371531+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/sbin/poweroff
+2026-12-10T06:38:29.371908+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:38:29.382354+00:00 victim-ubuntu systemd-logind[892]: The system will power off now!
+2026-12-10T06:38:29.398262+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:38:29.414119+00:00 victim-ubuntu systemd-logind[892]: System is powering down.
+2026-12-10T06:40:17.139994+00:00 victim-ubuntu systemd-logind[951]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-10T06:40:17.139999+00:00 victim-ubuntu systemd-logind[951]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-10T06:40:17.140004+00:00 victim-ubuntu systemd-logind[951]: New seat seat0.
+2026-12-10T06:40:17.140105+00:00 victim-ubuntu polkitd[884]: Loading rules from directory /etc/polkit-1/rules.d
+2026-12-10T06:40:17.140110+00:00 victim-ubuntu polkitd[884]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-12-10T06:40:17.140115+00:00 victim-ubuntu polkitd[884]: Finished loading, compiling and executing 6 rules
+2026-12-10T06:40:17.140128+00:00 victim-ubuntu polkitd[884]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-12-10T06:40:29.721051+00:00 victim-ubuntu login[1303]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+2026-12-10T06:40:29.721231+00:00 victim-ubuntu login[1303]: PAM adding faulty module: pam_lastlog.so
+2026-12-10T06:40:33.475198+00:00 victim-ubuntu login[1303]: pam_unix(login:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:40:33.520611+00:00 victim-ubuntu systemd-logind[951]: New session 1 of user jasmeet.
+2026-12-10T06:40:33.559963+00:00 victim-ubuntu (systemd): pam_unix(systemd-user:session): session opened for user jasmeet(uid=1000) by jasmeet(uid=0)
+2026-12-10T06:43:42.794326+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/nano /etcc/netplan/60-lab.yaml
+2026-12-10T06:43:42.795679+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:45:01.584879+00:00 victim-ubuntu CRON[1490]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:45:01.593322+00:00 victim-ubuntu CRON[1490]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:50:17.275420+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:54:13.092045+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee /etc/netplan/60-lab.yaml
+2026-12-10T06:54:13.094893+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:54:13.100998+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:54:19.618945+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee /etc/netplan/60-lab.yaml
+2026-12-10T06:54:19.620336+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:54:19.626549+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:55:01.603697+00:00 victim-ubuntu CRON[1515]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T06:55:01.611404+00:00 victim-ubuntu CRON[1515]: pam_unix(cron:session): session closed for user root
+2026-12-10T06:55:09.026678+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -s /etc/netplan/60-lab.yaml
+2026-12-10T06:55:09.028611+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:55:09.033660+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:56:21.072412+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T06:56:21.074383+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:56:21.193600+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:57:23.503275+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T06:57:23.504206+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:57:23.509311+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:58:30.067204+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T06:58:30.070095+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:58:30.073116+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T06:59:03.953395+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T06:59:03.954724+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T06:59:03.960094+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:04:28.543650+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:04:28.547336+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:04:28.550731+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:05:01.624804+00:00 victim-ubuntu CRON[1572]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:05:01.632108+00:00 victim-ubuntu CRON[1572]: pam_unix(cron:session): session closed for user root
+2026-12-10T07:05:34.792528+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/chmod 600 /etc/netplan/60-lab.yaml
+2026-12-10T07:05:34.793046+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:05:34.797402+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:05:43.985163+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/sbin/netplan apply
+2026-12-10T07:05:43.986141+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:05:44.841520+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:09:15.279085+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee /etc/netplan/60-lab.yaml
+2026-12-10T07:09:15.280110+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:09:15.285137+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:09:26.103418+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:09:26.105040+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:09:26.109733+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:09:35.833695+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:09:35.836679+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:09:35.839572+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:10:01.985832+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:10:01.987381+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:10:01.992414+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:10:48.511285+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:10:48.512343+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:10:48.517764+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:37.440039+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/tee -a /etc/netplan/60-lab.yaml
+2026-12-10T07:11:37.441048+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:11:37.448400+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:13:32.054265+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/cat /etc/netplan/60-lab.yaml
+2026-12-10T07:13:32.055722+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:13:32.061902+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:14:06.317135+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/sbin/netplan apply
+2026-12-10T07:14:06.319306+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T07:14:07.145614+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:15:01.641836+00:00 victim-ubuntu CRON[1791]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:15:01.649266+00:00 victim-ubuntu CRON[1791]: pam_unix(cron:session): session closed for user root
+2026-12-10T07:25:01.216883+00:00 victim-ubuntu CRON[1799]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:25:01.224350+00:00 victim-ubuntu CRON[1799]: pam_unix(cron:session): session closed for user root
+2026-12-10T07:35:01.237460+00:00 victim-ubuntu CRON[1808]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:35:01.246860+00:00 victim-ubuntu CRON[1808]: pam_unix(cron:session): session closed for user root
+2026-12-10T07:45:01.260543+00:00 victim-ubuntu CRON[1821]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:45:01.269948+00:00 victim-ubuntu CRON[1821]: pam_unix(cron:session): session closed for user root
+2026-12-10T07:55:01.280681+00:00 victim-ubuntu CRON[1832]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T07:55:01.289814+00:00 victim-ubuntu CRON[1832]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:05:01.300387+00:00 victim-ubuntu CRON[1843]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:05:01.308178+00:00 victim-ubuntu CRON[1843]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:15:01.322908+00:00 victim-ubuntu CRON[1853]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:15:01.332750+00:00 victim-ubuntu CRON[1853]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:17:01.342064+00:00 victim-ubuntu CRON[1857]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:17:01.356932+00:00 victim-ubuntu CRON[1857]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:25:01.371947+00:00 victim-ubuntu CRON[1865]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:25:01.382890+00:00 victim-ubuntu CRON[1865]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:35:01.395247+00:00 victim-ubuntu CRON[1873]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:35:01.402354+00:00 victim-ubuntu CRON[1873]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:45:01.413584+00:00 victim-ubuntu CRON[1883]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:45:01.421678+00:00 victim-ubuntu CRON[1883]: pam_unix(cron:session): session closed for user root
+2026-12-10T08:51:14.685382+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-10T08:51:14.688670+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T08:51:29.129936+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:51:55.478133+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/apt install openssh-server -y
+2026-12-10T08:51:55.478555+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T08:52:02.161397+00:00 victim-ubuntu useradd[2425]: new user: name=sshd, UID=109, GID=65534, home=/run/sshd, shell=/usr/sbin/nologin, from=none
+2026-12-10T08:52:08.879849+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:52:28.749284+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/systemctl enable --now ssh
+2026-12-10T08:52:28.750879+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T08:52:29.611541+00:00 victim-ubuntu sshd[2755]: Server listening on 0.0.0.0 port 22.
+2026-12-10T08:52:29.612030+00:00 victim-ubuntu sshd[2755]: Server listening on :: port 22.
+2026-12-10T08:52:29.614854+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:53:56.443835+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/ss -tlnp
+2026-12-10T08:53:56.445886+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T08:53:56.562383+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:55:01.432358+00:00 victim-ubuntu CRON[2768]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T08:55:01.439644+00:00 victim-ubuntu CRON[2768]: pam_unix(cron:session): session closed for user root
+2026-12-10T09:11:08.906159+00:00 victim-ubuntu sshd[2787]: Invalid user fakeuser from 192.168.145.129 port 44378
+2026-12-10T09:11:21.570166+00:00 victim-ubuntu sshd[2787]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-10T09:11:21.572066+00:00 victim-ubuntu sshd[2787]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.145.129 
+2026-12-10T09:11:23.519153+00:00 victim-ubuntu sshd[2787]: Failed password for invalid user fakeuser from 192.168.145.129 port 44378 ssh2
+2026-12-10T09:12:51.846014+00:00 victim-ubuntu sshd[2795]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.145.129  user=root
+2026-12-10T09:12:53.820873+00:00 victim-ubuntu sshd[2795]: Failed password for root from 192.168.145.129 port 33976 ssh2
+2026-12-10T09:13:27.426086+00:00 victim-ubuntu sshd[2795]: message repeated 2 times: [ Failed password for root from 192.168.145.129 port 33976 ssh2]
+2026-12-10T09:13:28.297955+00:00 victim-ubuntu sshd[2795]: Connection closed by authenticating user root 192.168.145.129 port 33976 [preauth]
+2026-12-10T09:13:28.298246+00:00 victim-ubuntu sshd[2795]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.145.129  user=root
+2026-12-10T09:15:01.029934+00:00 victim-ubuntu CRON[2798]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T09:15:01.040045+00:00 victim-ubuntu CRON[2798]: pam_unix(cron:session): session closed for user root
+2026-12-10T09:15:50.602110+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/grep 'Failed password' /var/log/auth.log
+2026-12-10T09:15:50.609455+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)
+2026-12-10T09:15:50.616699+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T09:17:01.049392+00:00 victim-ubuntu CRON[2809]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-10T09:17:01.056758+00:00 victim-ubuntu CRON[2809]: pam_unix(cron:session): session closed for user root
+2026-12-10T09:17:33.473486+00:00 victim-ubuntu sudo:  jasmeet : TTY=tty1 ; PWD=/home/jasmeet ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/jasmeet/auth.log
+2026-12-10T09:17:33.476579+00:00 victim-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by jasmeet(uid=1000)

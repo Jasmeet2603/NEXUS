@@ -8,6 +8,7 @@ FAILED = re.compile(
 ACCEPTED = re.compile(
     r"Accepted password for (?P<user>\S+) from (?P<ip>\S+) port (?P<port>\d+)"
 )
+REPEATED = re.compile(r"message repeated (?P<n>\d+) times")
 
 
 def parse_line(line, counter):
@@ -16,7 +17,8 @@ def parse_line(line, counter):
     match = FAILED.search(line)
     if match:
         result = "failure"
-        failed = 1
+        repeated = REPEATED.search(line)
+        failed = int(repeated.group("n")) if repeated else 1
     else:
         match = ACCEPTED.search(line)
         if not match:
